@@ -11,6 +11,7 @@ public class StudentManagement {
 		addStudent("Prakriti");
 		
 		displayInfo();
+		deleteStudent("Ram");
 	}
 	public static void addStudent(String name) {
 		
@@ -22,6 +23,14 @@ public class StudentManagement {
 		
 		for(String student:students) {
 			System.out.println(student);
+		}
+	}
+	public static void deleteStudent(String name) {
+		if(students.remove(name)) {
+			System.out.println(name+" Delete Successfully!");
+		}
+		else {
+			System.out.println(name+" Record not found.");
 		}
 	}
 }
