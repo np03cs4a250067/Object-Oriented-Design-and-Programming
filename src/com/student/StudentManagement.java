@@ -12,6 +12,7 @@ public class StudentManagement {
 		
 		searchStudent("Anurag");
 		displayInfo();
+		deleteStudent("Ram");
 	}
 	public static void addStudent(String name) {
 		
@@ -25,12 +26,21 @@ public class StudentManagement {
 			System.out.println(student);
 		}
 	}
+<<<<<<< HEAD
 	public static void searchStudent(String name) {
 		if(students.contains(name)) {
 			System.out.println(name+" found.");
 		}
 		else {
 			System.out.println(name+" not found.");
+=======
+	public static void deleteStudent(String name) {
+		if(students.remove(name)) {
+			System.out.println(name+" Delete Successfully!");
+		}
+		else {
+			System.out.println(name+" Record not found.");
+>>>>>>> feature-delete
 		}
 	}
 }
